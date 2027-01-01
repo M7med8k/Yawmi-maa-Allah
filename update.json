@@ -1,6 +1,6 @@
 {
-  "versionCode": 61,
-  "versionName": "10.2.5",
-  "apkUrl": "https://github.com/M7med8k/Yawmi-maa-Allah/releases/download/v10.2.5/Widgets-modified-v10.2.5.apk",
-  "notes": "• قسم القرآن الكريم: استمع وحمّل السور بصوت كبار القراء\n• قسم الأذكار: الصباح والمساء وبعد الصلاة والنوم\n• ويدجت صلاة قادمة صغير وتحسينات وإصلاحات"
+  "versionCode": 65,
+  "versionName": "10.2.9",
+  "apkUrl": "https://github.com/M7med8k/Yawmi-maa-Allah/releases/download/v10.2.9/Widgets-modified-v10.2.9.apk",
+  "notes": "• أذكار الصباح والمساء: اختر اللي يظهر الأول، وخط أوضح في الويدجت\n• زر إيقاف في إشعار الصمت لو خلصت الصلاة بدري\n• ترتيب جديد للشريط السفلي وإعدادات أنضف وتحسينات"
 }
